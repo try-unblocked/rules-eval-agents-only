@@ -1,5 +1,5 @@
 {
-  "name": "rules-eval-agents-only",
+  "name": "inventory-service",
   "version": "1.0.0",
-  "description": "Test repository for repo rules evaluation - AGENTS.md only"
+  "description": "Inventory and order management service"
 }
